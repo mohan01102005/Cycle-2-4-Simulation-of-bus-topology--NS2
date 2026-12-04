@@ -75,3 +75,4 @@ $ns at 4.5 "$cbr0 stop"
 #Call the finish procedure after 5 seconds of simulation time 
 $ns at 5.0 "finish" 
 $ns run
+<img width="1280" height="719" alt="517679305-f571bfa6-d14c-48b2-9178-b2cffb4c7b1a" src="https://github.com/user-attachments/assets/93cc4bf5-33c6-4d67-9f03-1d6bda30930e" />
